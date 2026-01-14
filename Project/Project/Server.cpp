@@ -15,5 +15,10 @@ int main()
         return x;
             });
 
+    CROW_ROUTE(app, "/karin")
+        ([]() {
+        return "HELLO KAREN";
+        });
+
     app.port(18080).multithreaded().run();
 }
